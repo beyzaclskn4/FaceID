@@ -1,0 +1,15 @@
+# --- Python Gereksiz Dosyaları ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.vscode/
+
+# --- YOLO ve Veri Seti (Güvenlik Önlemi) ---
+
+dataset/
+images/
+labels/
+runs/
+
